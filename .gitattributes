@@ -1,0 +1,29 @@
+* text=auto
+*.c text
+*.cpp text
+*.h text
+*.hpp text
+*.pro text
+*.pri text
+*.ts text
+*.qrc text
+*.qss text
+*.md text
+*.rst text
+*.yml text
+*.sh text eol=lf
+*.svg text
+*.qml text
+*.json text
+*.txt text
+*.rc text
+*.plist text
+*.xml text
+*.desktop text
+*.css text
+*.html text
+*.py text
+*.mm text
+*.py text
+*.bat text eol=crlf
+*.ps1 text eol=crlf
